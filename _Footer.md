@@ -1,1 +1,1 @@
-* TÄMÄ KURSSI ON IHAN VITUN MUNASTA!
+* © ShitCapsule
