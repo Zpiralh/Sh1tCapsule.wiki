@@ -4,7 +4,7 @@ koulukatu
 ***
 
 katukoulu
-
+![SHITCAPSULE](http://student.labranet.jamk.fi/~K3297/ShitCapsuleBluePrint.pdf)
 z<cxad
 sadasdg
 wqwg* ss*  s* 1.  
