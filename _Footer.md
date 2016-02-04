@@ -1,1 +1,1 @@
-* © ShitCapsule
+© ShitCapsule
