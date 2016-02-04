@@ -3,4 +3,4 @@
 
 
 * NIKON BLUEPRINT
-![](http://student.labranet.jamk.fi/~K2543/suunnittelu/jamppa_blueprint2.png)
+![](http://student.labranet.jamk.fi/~K2543/suunnittelu/jamppa_blueprint.png)
