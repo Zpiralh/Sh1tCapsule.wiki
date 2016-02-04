@@ -1,1 +1,0 @@
-* Katu jossa koulu on
