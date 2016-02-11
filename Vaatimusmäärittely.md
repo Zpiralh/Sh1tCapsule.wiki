@@ -233,9 +233,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia jokaisessa Androidin versiossa | Tekninen | "ASAP"-tuotantotiimi | Ulla | | P5 | 
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | toteutus |  "ASAP"-tuotantotiimi | Simo | | P5 | 
-|YVA0003| Nikke Kage tahtoo että palvelu toimii hänen mikroaaltouunillaan | toteutus |  "ASAP"-tuotantotiimi | Markku | | P1 |
+|YVA0001| Palvelun täytyy toimia jokaisessa Androidin versiossa | Tekninen | "ASAP"-tuotantotiimi | Ulla | P5 | 
+|YVA0002| Palvelun täytyy toimia Windows Phonessa | toteutus |  "ASAP"-tuotantotiimi | Simo |  P5 | 
+|YVA0003| Nikke Kage tahtoo että palvelu toimii hänen mikroaaltouunillaan | toteutus |  "ASAP"-tuotantotiimi | Markku |  P1 |
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
