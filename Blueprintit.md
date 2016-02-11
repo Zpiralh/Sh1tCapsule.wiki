@@ -1,6 +1,6 @@
 * KALLEN BLUEPRINT
-![SHITCAPSULE](http://student.labranet.jamk.fi/~K3297/KallenBlueprintit.png)
-![SHITCAPSULE](http://student.labranet.jamk.fi/~K3297/KalleCase.png)
+![SHITCAPSULE](http://student.labranet.jamk.fi/~K3297/KallenPrint.png)
+![SHITCAPSULE](http://student.labranet.jamk.fi/~K3297/KallenCase.png)
 
 * Use Case 1 Videopuhelun aloitus ShitApissä.
 
