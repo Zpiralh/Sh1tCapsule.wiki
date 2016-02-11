@@ -1,0 +1,1 @@
+Omistaja painaa nappia shitapissa ja namu putoo tarjottimelle
