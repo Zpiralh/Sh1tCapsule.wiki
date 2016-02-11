@@ -40,7 +40,7 @@ ShitCapsule Oy
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
   * Tuotteen odotetaan mullistavan eläimenhoidon maailman! Se toimii silloin kun omistaja on poissa eläimen luolta.
-  * Jarmo, 69, vanha runkkari lähti partioleirille. Hänen koiransa jäi vesikauhuisena kotiin nuolemaan näppejänsä. Jarmoa jäi ahdistamaan koiransa kohtalo mutta onneksi hän oli viime viikolla ostanut ShitCapsulen ja ladannut smarthhhphoneensa ShitApin. ShitApin kautta Jarmo päätti ottaa vidyapuhelun koiruliinsa ja antoi pari namulia sille. Jarmo, 69, vanha runkkari on siis onnellinen miekkonen=)
+  * Kalervo Pulsu, 72, lähti partioleirille. Hänen koiransa jäi vesikauhuisena kotiin nuolemaan näppejänsä. Kalervoa jäi ahdistamaan koiransa kohtalo mutta onneksi hän oli viime viikolla ostanut ShitCapsulen ja ladannut smarthhhphoneensa ShitApin. ShitApin kautta Kalervo päätti ottaa vidyapuhelun koiruliinsa ja antoi pari namulia sille. Kalervo Pulsu, 72, on siis onnellinen miekkonen=)
 ### Tilaaja
 
   * Jarno AKA NarsuMan
