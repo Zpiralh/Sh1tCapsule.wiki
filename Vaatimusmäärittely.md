@@ -171,10 +171,10 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 2
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * NAMUNAPPI
+  * NAMUNAPPI VAATII PALJON NAMUJA SEKÄ MASSIA OSTAA NIITÄ
+  * IIIISO PUINAINEN NAPPI JOSSA LUKEE NAMUJA
+  * VOI TEHDÄ ELÄIMESTÄ YLIPAINOISEN
 
 ### Ominaisuus 3
 
