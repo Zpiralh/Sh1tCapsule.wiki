@@ -11,3 +11,12 @@ Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
 
   * Arvo: Uskalikot, vaikuttajat
 
+
+### Ryhmä/segmentti:
+
+Mahdollinen asiakas
+
+### Välineet ja vehkeet:
+
+Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+
