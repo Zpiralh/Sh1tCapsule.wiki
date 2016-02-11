@@ -14,7 +14,7 @@
 ## ELIAKSEN BLUEPRINT
 ![](http://student.labranet.jamk.fi/~H9576/Namunappi%20-%20New%20Page.png)
 ## ELIAKSEN USE CASE
-![](http://student.labranet.jamk.fi/~H9576/User%20case.png)
+![](http://student.labranet.jamk.fi/~H9576/Capture.PNG)
 
 * [Use Case 1 Namujen täyttö ShitApissä.]
 
