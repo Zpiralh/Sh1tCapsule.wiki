@@ -1,0 +1,1 @@
+Omistaja täyttää namut kaatamalla pussin sisällön koneeseen! 
