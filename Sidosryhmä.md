@@ -1,0 +1,1 @@
+![](http://student.labranet.jamk.fi/~K3297/Sidosryhma.png)
