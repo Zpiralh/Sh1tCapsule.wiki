@@ -86,12 +86,15 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-Esimerkkejä! korvatkaa
-
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
+  * Asiakas 1, Jarno Purnu, 23, tradenomi, Muurame, Jyväskylä (Jätemies)
+  * Asiakas 2, Olga Tammimäki, 36, opiskelija, Petäjävesi, (Artesaani)
+  * Asiakas 3, Simo Selin, 55, erityisasiantuntija, ShitCity (Mies Paikallaan)
+  * Asiakas 4, Matias Moilanen, ??, hanttihomma mies, Sillan alla, (Best
+  * Asiakas 5, Maija Laatikka, 34, tilapalvelu asiantuntija, Jyväskylä (Nainen)
+  * Asiakas 6, Kalervo Pulsu, 72, eläkeläinen, ?? (Metsämies)
+  * Asiakas 7, Mauri "Sad Frog" L****n, 29, opiskelija, MemeFoorumeilla (Cuckbeta Aisankannattaja)
+  * Asiakas 8, Jamppa K. Ukka, 41, myrkytetty mies, ?? (Myrkkymies)
+  * Asiakas 9, Eliisa Avanto, 85, eläkeläinen, ?? (Eläinrakastaja)
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
