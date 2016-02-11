@@ -101,12 +101,12 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
  * [Linkki asiakasprofiiliin 1](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-1)
  * [Linkki asiakasprofiiliin 2](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-2)
  * [Linkki asiakasprofiiliin 3](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-3)
- * [Linkki asiakasprofiiliin 3](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-4)
- * [Linkki asiakasprofiiliin 3](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-5)
- * [Linkki asiakasprofiiliin 3](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-6)
- * [Linkki asiakasprofiiliin 3](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-7)
- * [Linkki asiakasprofiiliin 3](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-8)
- * [Linkki asiakasprofiiliin 3](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-9)
+ * [Linkki asiakasprofiiliin 4](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-4)
+ * [Linkki asiakasprofiiliin 5](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-5)
+ * [Linkki asiakasprofiiliin 6](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-6)
+ * [Linkki asiakasprofiiliin 7](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-7)
+ * [Linkki asiakasprofiiliin 8](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-8)
+ * [Linkki asiakasprofiiliin 9](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-9)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
