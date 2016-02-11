@@ -161,12 +161,13 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1 TÄYDELLINEN KUVA
+### Ominaisuus 1 TÄYDELLINEN KUVA VIDEOPUHELUSSA
 
   * KUVAN LAATU PARHAALLA KAPULALLA UNELMA
   * HELVETIN HYVÄ 4K KAMERA, VIDEO VÄHINTÄÄN 200Hz
   * USKOMATON UI NÄKYMÄ
   * VIDEON BITRATEA VOI TESTATA JA KUINKA SMOOTHI VIDEO ON
+  * PISSCAPSULE Oy PÄIHITETTY NÄILLÄ MAUSTEILLA
 
 ### Ominaisuus 2
 
