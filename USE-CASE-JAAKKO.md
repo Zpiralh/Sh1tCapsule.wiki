@@ -1,5 +1,5 @@
 ##JAAKON USE CASE
-![ShitCapsule](https://www.lucidchart.com/publicSegments/view/14ff3d60-651d-4442-a49e-421d2dc17ac6/image.png)
+![ShitCapsule](https://www.lucidchart.com/publicSegments/view/2431639a-c77f-445b-aea9-814a8e62221a/image.png)
 
 * [Use Case 1: ValvonnanAvaaminen](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCaseValvonnanAvaaminen)
 
