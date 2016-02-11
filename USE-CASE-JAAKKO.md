@@ -5,4 +5,4 @@
 
 * [Use Case 2: ValvonnanToiminta](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCaseValvonnanToiminta)
 
-* [Use Case 3: ]()
+* [Use Case 3: ValvonnanTaustatoiminta](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCaseValvonnanTaustatoiminta)
