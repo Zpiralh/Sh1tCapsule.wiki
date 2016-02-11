@@ -1,5 +1,5 @@
 * KALLEN BLUEPRINT
-![SHITCAPSULE](http://student.labranet.jamk.fi/~K3297/VidyaPuhelu.jpeg)
+![SHITCAPSULE](http://student.labranet.jamk.fi/~K3297/KallenBlueprintit.png)
 
 
 * NIKON BLUEPRINT
