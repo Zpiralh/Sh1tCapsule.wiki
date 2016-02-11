@@ -1,0 +1,1 @@
+Kun nappi on painettu niin aanimerkki alkaa kuulua. Aanimerkin voi itse valita.
