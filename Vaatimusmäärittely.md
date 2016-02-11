@@ -89,7 +89,7 @@ Tunnistetut asiakasprofiilit
   * Asiakas 1, Jarno Purnu, 23, tradenomi, Muurame, Jyväskylä (Jätemies)
   * Asiakas 2, Olga Tammimäki, 36, opiskelija, Petäjävesi, (Artesaani)
   * Asiakas 3, Simo Selin, 55, erityisasiantuntija, ShitCity (Mies Paikallaan)
-  * Asiakas 4, Matias Moilanen, ??, hanttihomma mies, Sillan alla, (Best
+  * Asiakas 4, Matias Moilanen, ??, hanttihomma mies, Sillan alla, (Bestiality)
   * Asiakas 5, Maija Laatikka, 34, tilapalvelu asiantuntija, Jyväskylä (Nainen)
   * Asiakas 6, Kalervo Pulsu, 72, eläkeläinen, ?? (Metsämies)
   * Asiakas 7, Mauri "Sad Frog" L****n, 29, opiskelija, MemeFoorumeilla (Cuck beta)
