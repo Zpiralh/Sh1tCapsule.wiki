@@ -92,7 +92,7 @@ Tunnistetut asiakasprofiilit
   * Asiakas 4, Matias Moilanen, ??, hanttihomma mies, Sillan alla, (Best
   * Asiakas 5, Maija Laatikka, 34, tilapalvelu asiantuntija, Jyväskylä (Nainen)
   * Asiakas 6, Kalervo Pulsu, 72, eläkeläinen, ?? (Metsämies)
-  * Asiakas 7, Mauri "Sad Frog" L****n, 29, opiskelija, MemeFoorumeilla (Cuckbeta Aisankannattaja)
+  * Asiakas 7, Mauri "Sad Frog" L****n, 29, opiskelija, MemeFoorumeilla (Cuck beta)
   * Asiakas 8, Jamppa K. Ukka, 41, myrkytetty mies, ?? (Myrkkymies)
   * Asiakas 9, Eliisa Avanto, 85, eläkeläinen, ?? (Eläinrakastaja)
 
