@@ -1,5 +1,6 @@
 * KALLEN BLUEPRINT
 ![SHITCAPSULE](http://student.labranet.jamk.fi/~K3297/KallenPrint.png)
+* KALLEN USE CASE
 ![SHITCAPSULE](http://student.labranet.jamk.fi/~K3297/KallenCase.png)
 
 * Use Case 1 Videopuhelun aloitus ShitApissä.
