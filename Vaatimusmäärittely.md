@@ -9,9 +9,7 @@ Salattu/Julkinen
 ### Oikeudet
 
 Kuka omistaa dokumentin?
-* Elias "Elvis" Wirtanen
-* Niko "seeeya" Walkonen
-* Kalle "KAKEPLZ" Otollinen 
+ShitCapsule Oy
 
 
 ## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
