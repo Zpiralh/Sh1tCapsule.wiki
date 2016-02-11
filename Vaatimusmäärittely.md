@@ -161,12 +161,12 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Ominaisuus 1 TÄYDELLINEN KUVA
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * KUVAN LAATU PARHAALLA KAPULALLA UNELMA
+  * HELVETIN HYVÄ KAMERA
+  * USKOMATON UI NÄKYMÄ
+  * VIDEON BITRATEA VOI TESTATA JA KUINKA SMOOTTI VIDEO
 
 ### Ominaisuus 2
 
