@@ -95,7 +95,7 @@ Tunnistetut asiakasprofiilit
   * Asiakas 7, Mauri "Sad Frog" L****n, 29, opiskelija, MemeFoorumeilla (Cuck beta)
   * Asiakas 8, Jamppa K. Ukka, 41, myrkytetty mies, ?? (Myrkkymies)
   * Asiakas 9, Eliisa Avanto, 85, eläkeläinen, ?? (Eläinrakastaja)
-
+## Linkit
   * [Linkki asiakasprofiiliin 1](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-1)
   * [Linkki asiakasprofiiliin 2](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-2)
   * [Linkki asiakasprofiiliin 3](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-3)
