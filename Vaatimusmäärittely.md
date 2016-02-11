@@ -21,7 +21,7 @@ Julkinen
 
 ### Oikeudet
 
-Pet capsule Oy
+ShitCapsule Oy
 
 
 
