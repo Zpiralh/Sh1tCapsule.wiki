@@ -13,3 +13,6 @@
 ![](http://student.labranet.jamk.fi/~K2543/suunnittelu/jamppa_blueprintterinjo.png)
 ## ELIAKSEN BLUEPRINT
 ![](http://student.labranet.jamk.fi/~H9576/Namunappi%20-%20New%20Page.png)
+## ELIAKSEN USE CASE
+![](http://student.labranet.jamk.fi/~H9576/User%20case%20namunappi.png)
+
