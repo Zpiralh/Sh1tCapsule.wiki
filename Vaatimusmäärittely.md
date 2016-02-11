@@ -28,7 +28,7 @@ ShitCapsule Oy
 ## Sisältö
 
 * 1. Blueprintit
-* 1.2 User Cases
+* 1.1 User Cases
 
 
 
