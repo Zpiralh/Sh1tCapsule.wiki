@@ -72,7 +72,7 @@ ShitCapsule Oy
 
 Sidosryhmät (esimerkkejä)
 
-* [Linkki sidosryhmän omaan sivuun]()
+* [Linkki sidosryhmän omaan sivuun](https://github.com/Zpiralh/Sh1tCapsule/wiki/Sidosryhm%C3%A4)
 * PissCapsule Oy, Kilpailija
 
 
