@@ -8,7 +8,6 @@ Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
 ShitCapsule Oy
 
 
