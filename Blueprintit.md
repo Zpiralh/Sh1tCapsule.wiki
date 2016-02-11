@@ -16,3 +16,10 @@
 ## ELIAKSEN USE CASE
 ![](http://student.labranet.jamk.fi/~H9576/User%20case.png)
 
+* [Use Case 1 Namujen täyttö ShitApissä.]
+
+* [Use Case 2 Namujen anto ShitApissä.]
+
+* [Use Case 3 Äänimerkki namuja antaessa ShitApissä.]
+
+
