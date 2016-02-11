@@ -27,7 +27,9 @@ ShitCapsule Oy
 
 ## Sisältö
 
-Sisällysluettelo ?
+1. Blueprintit
+1.2 User Cases
+
 
 
 ## Johdatus
