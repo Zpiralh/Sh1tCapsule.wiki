@@ -176,13 +176,13 @@ ohjelmiston osa-alueita/lohkoja?
   * IIIISO PUINAINEN NAPPI JOSSA LUKEE NAMUJA
   * VOI TEHDÄ ELÄIMESTÄ YLIPAINOISEN
 
-### Ominaisuus 3
+### Ominaisuus 3 Ilmanraikastin
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+* Raikastaa eläimen ulosteen ja virtsan hajun erittäin tehokkaasti näin tehokasta ilmanraikastinta ei ole muilla.
+* Painetaan nappia ShitAppissä joka aktivoi ilmanraikastimen ShitCapsulen sisällä
+* Tarvitsee valittavissa olevan hajun.
+* Erittäin helposti saatavissa ShitAppissa
+* Testauksessa huomioitava se että voi aiheuttaa testivaiheessa hajuhaittoja
 
 ### Ominaisuus 4
 
