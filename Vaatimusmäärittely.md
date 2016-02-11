@@ -169,15 +169,15 @@ ohjelmiston osa-alueita/lohkoja?
   * VIDEON BITRATEA VOI TESTATA JA KUINKA SMOOTHI VIDEO ON
   * PISSCAPSULE Oy PÄIHITETTY NÄILLÄ MAUSTEILLA
 
-### Ominaisuus 2
+### Ominaisuus 2 NAMUNAPPI
 
-  * NAMUNAPPI
   * NAMUNAPPI VAATII PALJON NAMUJA SEKÄ MASSIA OSTAA NIITÄ
   * IIIISO PUINAINEN NAPPI JOSSA LUKEE NAMUJA
   * VOI TEHDÄ ELÄIMESTÄ YLIPAINOISEN
 
 ### Ominaisuus 3 Ilmanraikastin
 
+* Vain saatavana lisälaitteen kanssa
 * Raikastaa eläimen ulosteen ja virtsan hajun erittäin tehokkaasti näin tehokasta ilmanraikastinta ei ole muilla.
 * Painetaan nappia ShitAppissä joka aktivoi ilmanraikastimen ShitCapsulen sisällä
 * Tarvitsee valittavissa olevan hajun.
