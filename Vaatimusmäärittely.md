@@ -29,7 +29,7 @@ ShitCapsule Oy
 
 * 1. Blueprintit
 * 1.1 User Cases
-
+* 2. Profiilit
 
 
 ## Johdatus
@@ -39,9 +39,8 @@ ShitCapsule Oy
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
-
+  * Tuotteen odotetaan mullistavan eläimenhoidon maailman! Se toimii silloin kun omistaja on poissa eläimen luolta.
+  * Jarmo, 69, vanha runkkari lähti partioleirille. Hänen koiransa jäi vesikauhuisena kotiin nuolemaan näppejänsä. Jarmoa jäi ahdistamaan koiransa kohtalo mutta onneksi hän oli viime viikolla ostanut ShitCapsulen ja ladannut smarthhhphoneensa ShitApin. ShitApin kautta Jarmo päätti ottaa videaypuhelun koiruliinsa ja antoi pari namulia sille. Jarmo, 69, vanha runkkari on siis onnellinen miekkonen=)
 ### Tilaaja
 
   * Kuka on tilaaja, yhteistiedot ?
