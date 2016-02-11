@@ -161,13 +161,13 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1 TÄYDELLINEN KUVA VIDEOPUHELUSSA
+### Ominaisuus 1 SD KUVA VIDEOPUHELUSSA
 
   * KUVAN LAATU PARHAALLA KAPULALLA UNELMA 4K TAI UHD JA VÄHINTÄÄN 200Hz
-  * HELVETIN HYVÄ 4K 200Hz VIDEOKAMERA
+  * 1990-vuodelta webbi kamera, PERUS NETTI , perus raspi.
   * USKOMATON UI NÄKYMÄ
   * VIDEON BITRATEA VOI TESTATA JA KUINKA SMOOTHI VIDEO ON
-  * PISSCAPSULE Oy PÄIHITETTY NÄILLÄ MAUSTEILLA
+  * PISSCAPSULELLA ON HD ME HÄVITTIIN.
 
 ### Ominaisuus 2 NAMUNAPPI
 
