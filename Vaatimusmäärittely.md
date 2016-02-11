@@ -34,10 +34,8 @@ ShitCapsule Oy
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+* Dokumentin tehtävänä on esitellä uusi innovatiivinen laite eläimelle ja omistajalle. 
+
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
