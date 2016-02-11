@@ -96,8 +96,6 @@ Tunnistetut asiakasprofiilit
   * Asiakas 8, Jamppa K. Ukka, 41, myrkytetty mies, ?? (Myrkkymies)
   * Asiakas 9, Eliisa Avanto, 85, eläkeläinen, ?? (Eläinrakastaja)
 
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
-
  * [Linkki asiakasprofiiliin 1](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-1)
  * [Linkki asiakasprofiiliin 2](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-2)
  * [Linkki asiakasprofiiliin 3](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-3)
