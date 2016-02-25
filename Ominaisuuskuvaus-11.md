@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Äänimerkki namuja annettaessa
 
 * Ominaisuuden vastuuhenkilö: Elias Virtanen
 * Status: Hyväksytty
