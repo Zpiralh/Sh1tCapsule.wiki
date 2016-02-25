@@ -31,7 +31,7 @@ Ilmanraikastin raikastaa ilman ShitCapsulen sisällä ja hävittää ulosteen ja
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Ilmasraikastin voi vain käyttää ShitCapsule-tuoteperheeseen kuuluvia ilmanraikastimia
+* Ilmanraikastin voi vain käyttää ShitCapsule-tuoteperheeseen kuuluvia ilmanraikastimia
 
 
 ### Testauksessa huomioitavaa:
