@@ -1,11 +1,11 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Sitruunasumute ansa
 
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Kun koira räyhää ja tahdot siihen etäisesti lopun. Nappia painamalla shitapissa tai nettisivuilla, namunappi systeemi pudottaa namun kun koira tulee syömään sitä niin se ruiskasee sitruunasumutetta naamalle.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -18,7 +18,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
+* _Käyttäjänä haluan, että sumutin saa eläimen lopettamaan haukkumisen tai muun sekoilun._
 * _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
 #3
 
@@ -29,17 +29,17 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Sumutenappia painaessa alkaa soimaan Guile-theme.
+* Sitruunasumutteen happamuuden säätö on käyttäjän vallassa.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* Suihkasun pitää olla tarpeeksi laaja että varmasti osuu silmille.
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Eläimelle ei saa tapahtua fyysistä vahinkoa.
 
 
 ### Testauksessa huomioitavaa:
