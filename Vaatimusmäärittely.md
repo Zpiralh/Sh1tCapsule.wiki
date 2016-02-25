@@ -161,13 +161,13 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1 SD KUVA VIDEOPUHELUSSA
+### Ominaisuus 1 Nightvision kamerassa
 
-  * HUONO KUVANLAATU JOSTA SAA JUST JA JUST SELVÄÄ
-  * 1990-vuodelta webbi kamera, PERUS NETTI , perus raspi.
+  * NÄKEÄÄ PIMEÄSSÄKIN ELUKKANSA.
+  * NIGHTVISION GOGGLESIT
   * USKOMATON UI NÄKYMÄ
-  * VIDEON BITRATEA VOI TESTATA JA KUINKA SMOOTHI VIDEO ON
-  * PISSCAPSULELLA ON HD ME HÄVITTIIN.
+  * VOI TESTATA LAITTAMALLA VALOT KIINNI
+  * BOOM!
 
 ### Ominaisuus 2 NAMUNAPPI
 
@@ -193,11 +193,11 @@ ohjelmiston osa-alueita/lohkoja?
   * JEP
   * HUOMIOITAVAA TESTAUKSESSA KAMERAN KÄÄNTYVÄN ALUSTAN ÖLJYT JA PURKALLA KIINNITYS
 
-### Ominaisuus 4
+### Ominaisuus 5 RANKASUKOPPI
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
+  * RANKAISEE ELUKKAA KUN SE TOIMII VÄÄRIN
+  * VEITSI
+  * VÄKIVALTAINEN UI NÄKYMÄ
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
