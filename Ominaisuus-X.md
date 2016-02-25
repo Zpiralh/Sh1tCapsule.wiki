@@ -19,7 +19,6 @@ ShitCapsule tarjoaa ShitAppin kautta häkin helppokäyttöisiä valvontatyökalu
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan, että voin nähdä lemmikkini syövän ja juovan hyvin, koska tiedän kun olen poissa kotoa, että kaikki on hyvin_
-#3
 
 ### Käyttöliittymänäkymä/mock
 
