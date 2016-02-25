@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Namunappi
 
 * Ominaisuuden vastuuhenkilö: Elias Virtanen
 * Status: Hyväksytty
