@@ -1,25 +1,16 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Juomakupin veden vaihtaja
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: seeeya
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
-
-### Käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
+Voit vaihtaa etänä lemmikkisi juomaveden painammalla ShitAppissa nappia "vaihda vesi"
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Käyttäjänä haluan, että saan vaihdettua veden mihin aikaan tahansa vuorokaudesta.
+* Ylläpitäjänä haluan, että vettä on helppo lisätä ShitCapsulen vesisäiliöön!
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -29,23 +20,25 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä saa vaihdettua lemmikkinsä juomaveden mihin aikaan
+* Veden tila nähtävissä ShitAppissa
+* Ilmoitus ylläpitäjälle kun säiliönvesi on vähissä.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* Vesi voi loppua.
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Vettä oltava säiliössä 
+* Viemäröintioltava hyvin lähellä johon saadaan vanha vesi menemään
 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Kehitysideat otettava vastaan
+* Voi olla sotkuista touhua
 
 
 ### Aikataulu/Roadmap
