@@ -1,11 +1,9 @@
-# Ominaisuus XXXXXXX
-
+# Ominaisuus Videopuhelussa kuvankaappaus.
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
-
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Videopuhelua katsoessa kun näet eläimen tekevän jotain hauskaa tai näyttävän kivalle niin painat kuvankaappaus nappia joka tallentaa kuvan ElvisPilveen.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -18,8 +16,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Käyttäjänä haluan, että kuvanlaatu pysyy hyvänä._
+* _Ylläpitäjänä haluan, että kuvat tallentuvat ElvisPilveen, jotta voin vakoilla ihmisten shaibaa._
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -29,22 +27,22 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä kuulee perinteisen kameran kuvanottoäänen.
+* Kuvien määrä, yhtä napin painallusta kohden.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* Kuvan kaappauksen pitää tapahtua instana.
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Kuvat saa vain olla elvis formaatissa.
 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* Testaajalla pitää olla näköaisti kunnossa.
 * 
 
 
