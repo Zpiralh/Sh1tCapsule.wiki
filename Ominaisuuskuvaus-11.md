@@ -1,25 +1,23 @@
 # Ominaisuus XXXXXXX
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Elias Virtanen
+* Status: Hyväksytty
 
 ### Kuvaus
-
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Namuja annettaessa kuuluva äänimerkki. Kun namun antaa niin häkissä olevasta kaiuttimesta kuuluu ääni.
 
 
 ### Käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
+* [Use Case 1](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCase-Aanimerkki-namuja-antaessa)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Käyttäjä haluaa että äänimerkki ei ole liian hiljainen.
+* Ylläpitäjä haluaa että äänenvalintalistassa on tarpeeksi monta vaihtoehtoa.
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -29,18 +27,15 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Kaiutin pitää olla päällä.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Jos käyttäjä haluaa valita oman äänimerkin niin hänellä täytyy olla ShitApp.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* Äänimerkin voi valita vain ylläpitäjän listasta.
 
 ### Testauksessa huomioitavaa:
 
