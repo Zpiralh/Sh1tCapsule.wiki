@@ -1,7 +1,7 @@
 # Ominaisuus XXXXXXX
 
 * Ominaisuuden vastuuhenkilö: Elias Virtanen
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status: Hyväksytty
 
 ### Kuvaus
 Namunappi. Namuja antamiseen tarvitsee ladata kännykkäänsä ShitApp:in, jonka avulla namuja annetaan eläimelle.
@@ -16,8 +16,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Käyttäjä haluaa että namuja voi antaa nopeasti ja että ShitApp on nopeasti toimiva.
+* Ylläpitäjä haluaa että ShitApp ei kaadu useasti.
 #3
 
 ### Käyttöliittymänäkymä/mock
