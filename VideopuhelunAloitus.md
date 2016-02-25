@@ -1,2 +1,3 @@
 ### Videopuhelun Aloitus
-* Videopuhelu aloitetaan avaamalla ShitApp, jonka jälkeen painetaan valikosta Videopuhelu nappia. 
+* Kirjaudutaan sisään kännykällä ShitAppiin tai tietokoneella vastaavaan ohjelmaan.
+* ShitApissä valitaan videopuhelu optio.
