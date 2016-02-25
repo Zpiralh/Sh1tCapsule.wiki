@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-ShitCapsule tarjoaa ShitAppin kautta häkin helppokäyttöisiä valvontatyökaluja. Tärkeisiin paikkoihin asennetut anturit antavat tietoa käyttäjälle. Antureita on mm. ruokakupissa, juomapullossa, heinälaatikossa ja wc-laatikossa. Antureiden avulla mitataan mitä eläin on tehnyt, tehdään arvio että onko kaikki kunnossa ja siirretään data ShitAppiin. ShitApp myös valvoo taustalla antureiden avulla jos on pielessä.
+ShitCapsule tarjoaa ShitAppin kautta häkin helppokäyttöisiä valvontatyökaluja. Tärkeisiin paikkoihin asennetut anturit antavat tietoa käyttäjälle. Antureita on mm. ruokakupissa, juomapullossa, heinälaatikossa ja wc-laatikossa. Antureiden avulla mitataan mitä eläin on tehnyt, tehdään arvio että onko kaikki kunnossa ja siirretään data ShitAppiin.
 
 ### Käyttötapaukset (Use Cases)
 
