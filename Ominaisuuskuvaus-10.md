@@ -1,19 +1,17 @@
 # Ominaisuus XXXXXXX
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: Elias Virtanen
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
-
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Namunappi. Namuja antamiseen tarvitsee ladata kännykkäänsä ShitApp:in, jonka avulla namuja annetaan eläimelle.
 
 ### Käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
+* [Use Case 1](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCase-Namujenanto)
+* [Use Case 2](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCase-Namujentaytto)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
