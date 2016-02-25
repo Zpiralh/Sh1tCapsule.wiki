@@ -1,11 +1,11 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Videopuhelussa pimeänäkö
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: kakezpz
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Videopuhelussa pimeänäkö optiolla näkee elukkansa pimeässäkin.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -18,8 +18,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Käyttäjänä haluan, että videokuvan laatu ei huonone liikaa, että siitä saa vielä selvää_
+* _Ylläpitäjänä haluan, että minua ei häiritä._
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -29,17 +29,16 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä näkee ruudulla, pimeänäkö logon.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* Kuvalaadun pitää pysyä siedettävänä.
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Täytyy olla pimeää.
 
 
 ### Testauksessa huomioitavaa:
