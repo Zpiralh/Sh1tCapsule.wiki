@@ -10,8 +10,11 @@ ShitCapsule tarjoaa ShitAppin kautta häkin helppokäyttöisiä valvontatyökalu
 ### Käyttötapaukset (Use Cases)
 
 [Use Case 1: ValvonnanAvaaminen](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCaseValvonnanAvaaminen)
+
 [Use Case 2: ValvonnanToiminta](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCaseValvonnanToiminta)
+
 [Use Case 3: ValvonnanTaustatoiminta](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCaseValvonnanTaustatoiminta)
+
 
 ### Alustavat käyttäjätarinat (User Storys)
 
