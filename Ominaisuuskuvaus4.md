@@ -1,25 +1,17 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Ilmanraikastin
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: seeeya
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
-
-### Käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
+Ilmanraikastin raikastaa ilman ShitCapsulen sisällä ja hävittää ulosteen ja virtsan hajun ShitCapsulesta
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Käyttäjänä haluan, että ilmanraikastin toimii erittäin hyvin ja että se on helposti käytettävissä
+* _Ylläpitäjänä haluan, että ilmanraikastin on helppo asentaa ja vaihtaa ShitCapsuleen.
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -29,23 +21,23 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* ShitCapsule Ilmanraikastin 2.0-lisälaite
+* Ilmanraikastin ominaisuus aktivoituna
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Voi aiheuttaa hajuhaittoja
+* Ilmanraikastin voi olla tyhjä
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Ilmasraikastin voi vain käyttää ShitCapsule-tuoteperheeseen kuuluvia ilmanraikastimia
 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Käyttäjien mielipide otettava erittäin hyvin huomioon
+* Voi aiheuttaa hajuhaittoja
 
 
 ### Aikataulu/Roadmap
