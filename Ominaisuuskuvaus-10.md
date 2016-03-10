@@ -22,7 +22,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](http://student.labranet.jamk.fi/~H9576/Kuva1.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
