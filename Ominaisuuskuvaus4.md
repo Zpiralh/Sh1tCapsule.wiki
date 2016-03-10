@@ -17,7 +17,7 @@ Ilmanraikastin raikastaa ilman ShitCapsulen sisällä ja hävittää ulosteen ja
 ### Käyttöliittymänäkymä/mock
 
 
-[![](http://student.labranet.jamk.fi/~K2543/suunnittelu/IlmanRaikastin_PIANI.png)](http://student.labranet.jamk.fi/~K2543/suunnittelu/IlmanRaikastin_ISO.PNG)
+[![](http://student.labranet.jamk.fi/~K2543/suunnittelu/IlmanRaikastin_PIANI.PNG)](http://student.labranet.jamk.fi/~K2543/suunnittelu/IlmanRaikastin_ISO.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
