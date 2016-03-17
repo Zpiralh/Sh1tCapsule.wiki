@@ -22,7 +22,8 @@ ShitCapsule tarjoaa ShitAppin kautta häkin helppokäyttöisiä valvontatyökalu
 
 ### Käyttöliittymänäkymä/mock
 
-![http://i.imgur.com/7nWPSbV.png?1](https://www.fluidui.com/editor/live/preview/p_2KqrdiLh0M228xAlwLdlkZqoeOPTTKPE.1458224471594)
+![](http://i.imgur.com/7nWPSbV.png?1)
+[FluidUI-linkki](https://www.fluidui.com/editor/live/preview/p_2KqrdiLh0M228xAlwLdlkZqoeOPTTKPE.1458224471594)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
