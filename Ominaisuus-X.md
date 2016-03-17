@@ -1,7 +1,7 @@
 # ShitCapsulen valvonta
 
 * Ominaisuuden vastuuhenkilö: Jaakko Tammela
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status: Hyväksytty
 
 ### Kuvaus
 
