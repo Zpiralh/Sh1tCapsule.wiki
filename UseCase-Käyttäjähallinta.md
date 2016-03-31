@@ -1,4 +1,3 @@
-
 1) Hallitse käyttäjäoikeuksia
 * Voit antaa ja poistaa käyttäjäoikeuksia.
 
