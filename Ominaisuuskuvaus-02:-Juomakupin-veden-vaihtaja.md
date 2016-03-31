@@ -1,7 +1,7 @@
 # Ominaisuus 02: Juomakupin veden vaihtaja
 
 * Ominaisuuden vastuuhenkilö: seeeya
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status: Hyväksytty
 
 ### Kuvaus
 
