@@ -1,4 +1,4 @@
-# Äänimerkki
+# Ominaisuus 05: Äänimerkki
 
 * Ominaisuuden vastuuhenkilö: Elias Virtanen
 * Status: Hyväksytty
