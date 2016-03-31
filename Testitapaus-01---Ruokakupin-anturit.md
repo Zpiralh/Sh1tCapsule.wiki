@@ -20,8 +20,8 @@ Saada selville miten paljon ulkoiset tekijät vaikuttavat anturien antamaan data
 ### Linkit
 
   * Vaatimus: []()    
-  * Käyttötapaus: []()
-  * Ominaisuus: [Ominaisuus X](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuus-X)
+  * Käyttötapaus: [UseCase ValvonnanToiminta](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCaseValvonnanToiminta)
+  * Ominaisuus: [Ominaisuus 07](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-07:-Valvonta)
 
 ### Alkutilanne (Pre-state): 
 
@@ -42,6 +42,8 @@ Toistetaan seuraavat testiaskeleet seuraavilla arvoilla 100%, 50% ja 0%
 ### Testin lopputilanne (End-State)
 
 
+
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-(PASS FAIL)
+PASS: Anturit antavat oletetun arvon kaikissa askeleissa
+FAIL: Data ei ole oikein
