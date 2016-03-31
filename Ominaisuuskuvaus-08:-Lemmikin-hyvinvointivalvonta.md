@@ -18,27 +18,16 @@ ShitAppin valvontatyökaluihin kuuluu jatkuva hyvinvointivalvonta, joka antureid
 
 ### Käyttöliittymänäkymä/mock
 
-![]()
+n/a
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Ilmoitus tulee käyttäjälle vaikka sovellus ei olisi aktiivisena
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* Ilmoituksen tulee olla järjestelmäkielellä ja oletusilmoitusäänellä
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
+* False positive-tapaukset tulisi minimoida
