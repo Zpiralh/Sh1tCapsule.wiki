@@ -29,11 +29,6 @@ ShitCapsule ja ShitApp asennettu oikein, ruokakuppi täytetty ja anturi testattu
 
 ### Testiaskeleet (Test Steps)
 
-Toistetaan seuraavat testiaskeleet seuraavilla arvoilla 100%, 50% ja 0%
- 1. Täytä ruokakuppi yllä olevien arvojen perusteella
- 2. Lisää ulkoinen tekijä
- 3. Tarkista annettu data ShitAppistä
-
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
 | 1. Avaa ShitAppin valvonta ja täytä ruokakuppi täyteen | ShitAppissä oleva mittari näyttää ruokakupin tilan olevan 100% |
