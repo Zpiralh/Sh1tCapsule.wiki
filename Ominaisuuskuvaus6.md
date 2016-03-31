@@ -30,7 +30,6 @@ Voit tällä ominaisuudella viilentää lemmikkisi oloa
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tarvitset ShitCapsule Tuuletus 4 -lisälaitteen
 * Tuuletusominaisuus aktivoituna ShitAppissa.
 
 
