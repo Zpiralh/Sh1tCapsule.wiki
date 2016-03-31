@@ -47,4 +47,5 @@ ShitApp ilmoittaa oikein joka kerta
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS: Ilmoitukset tulevat oikein ja riippuen ruuan määrästä joko teksti- tai äänimuodossa
+
 FAIL: Ilmoitukset eivät tule oikein
