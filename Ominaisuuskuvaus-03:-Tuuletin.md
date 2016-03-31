@@ -31,6 +31,3 @@ n/a
 
 * Käyttäjien mielipiteet otettava huomioon
 * Voi aiheuttaa erittäin viileät oltavat
-
-
-
