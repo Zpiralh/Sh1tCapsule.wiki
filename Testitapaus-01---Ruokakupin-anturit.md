@@ -34,10 +34,18 @@ Toistetaan seuraavat testiaskeleet seuraavilla arvoilla 100%, 50% ja 0%
  2. Lisää ulkoinen tekijä
  3. Tarkista annettu data ShitAppistä
 
+| Testiaskel | Odotettu tulos |
+| ---------- | -------------- |
+| 1. Avaa ShitAppin valvonta ja täytä ruokakuppi täyteen | ShitAppissä oleva mittari näyttää ruokakupin tilan olevan 100% |
+| 2. Lisää ulkoinen tekijä | ShitAppissä oleva mittari näyttää ruokakupin tilan olevan vieläkin 100% |
+| 3. Täytä ruokakuppi 50%:iin | ShitAppissä oleva mittari näyttää ruokakupin tilan olevan 50% |
+| 4. Lisää ulkoinen tekijä | ShitAppissä oleva mittari näyttää ruokakupin tilan olevan vieläkin 50% |
+| 5. Tyhjennä ruokakuppi | ShitAppissä oleva mittari näyttää ruokakupin tilan olevan 0% |
+| 6. Lisää ulkoinen tekijä | ShitAppissä oleva mittari näyttää ruokakupin tilan olevan vieläkin 0% |
+
 ### Huomioitava testin aikana
 
-1. 
-2. 
+1. Käytetään samaa ulkoista tekijää koko testin ajan
 
 ### Testin lopputilanne (End-State)
 
