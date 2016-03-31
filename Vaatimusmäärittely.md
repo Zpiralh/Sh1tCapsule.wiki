@@ -245,7 +245,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Ominaisuus kohtaiset vaatimukset 
 
-| Vaatimus ID | Kuvaus | Tyyppi | Ominaisuus | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Ominaisuus | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |PRQ0001| Ilmanraikastin on aktivoitu ShitCapsulen asetuksista | Ilmanraikastin | "ASAP"-tuotantotiimi | P3 |
 |PRQ0002| Ilmanraikastin on asennettu pakkausselosteen mukaisesti | Ilmanraikastin | "ASAP"-tuotantotiimi | P3 |
