@@ -1,7 +1,7 @@
 # Ominaisuus Tuuletin
 
 * Ominaisuuden vastuuhenkilö: seeeya
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status Hyväksytty
 
 ### Kuvaus
 
@@ -37,10 +37,6 @@ Voit tällä ominaisuudella viilentää lemmikkisi oloa
 
 * Käyttäjien mielipiteet otettava huomioon
 * Voi aiheuttaa erittäin viileät oltavat
-
-
-### Aikataulu/Roadmap
-
 
 
 
