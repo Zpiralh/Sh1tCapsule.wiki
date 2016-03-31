@@ -1,6 +1,6 @@
 ## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 1.0
 
 ### Materiaalin luokittelu
 
@@ -27,9 +27,7 @@ ShitCapsule Oy
 
 ## Sisältö
 
-* 1. Blueprintit
-* 1.1 User Cases
-* 2. Profiilit
+--
 
 
 ## Johdatus
