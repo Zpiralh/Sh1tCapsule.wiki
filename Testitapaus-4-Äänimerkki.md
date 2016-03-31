@@ -25,9 +25,6 @@ Namut on laitettu koneeseen ja valmistaudutaan antamaan namu
 
 ### Testiaskeleet (Test Steps)
 
-esim 1:
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
-
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
 | 1. Käynnistä ShitApp | ShitApp käynnistyy |
