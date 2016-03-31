@@ -19,7 +19,7 @@ Namun täytyy tulla koneesta alle 10 sekunissa vaikka palvelu olisikin rasitukse
 
   * Vaatimus: [REQID10202]() Namun anto saa kestää korkeintaan 10 sekuntia  
   * Käyttötapaus: [Namunanto](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCase-Namujenanto)
-  * Ominaisuus: [Namunanto](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-10)
+  * Ominaisuus: [Namunanto](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-04:-Namunappi)
 
 ### Alkutilanne (Pre-state): 
 
