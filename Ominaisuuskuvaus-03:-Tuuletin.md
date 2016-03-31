@@ -1,4 +1,4 @@
-# Ominaisuus Tuuletin
+# Ominaisuus 03: Tuuletin
 
 * Ominaisuuden vastuuhenkilö: seeeya
 * Status Hyväksytty
