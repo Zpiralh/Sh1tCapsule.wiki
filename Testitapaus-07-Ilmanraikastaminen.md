@@ -17,7 +17,7 @@ Testataan että saadaanko ilmanraikastimeen yhteys ja saadaanko aktivoitua ilman
 
 ### Linkit
 
-  * Vaatimus:
+  * Vaatimus:[PRQ0001](https://github.com/Zpiralh/Sh1tCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-vaatimukset-functional-requirements) [PRQ0002](https://github.com/Zpiralh/Sh1tCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-vaatimukset-functional-requirements)
   * Käyttötapaus: [Ilmanraikastin](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCase-Ilmanraikastus)
   * Ominaisuus: [Ilmanraikastin](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-01:-Ilmanraikastin)
 
