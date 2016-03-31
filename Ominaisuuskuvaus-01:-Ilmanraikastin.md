@@ -38,10 +38,3 @@ Ilmanraikastin raikastaa ilman ShitCapsulen sisällä ja hävittää ulosteen ja
 
 * Käyttäjien mielipide otettava erittäin hyvin huomioon
 * Voi aiheuttaa hajuhaittoja
-
-
-### Aikataulu/Roadmap
-
-
-
-
