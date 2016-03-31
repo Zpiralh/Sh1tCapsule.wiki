@@ -1,7 +1,7 @@
 # Ominaisuus 03: Tuuletin
 
 * Ominaisuuden vastuuhenkilö: seeeya
-* Status Hyväksytty
+* Status: Hyväksytty
 
 ### Kuvaus
 
@@ -15,8 +15,7 @@ Voit tällä ominaisuudella viilentää lemmikkisi oloa
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
+n/a
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
