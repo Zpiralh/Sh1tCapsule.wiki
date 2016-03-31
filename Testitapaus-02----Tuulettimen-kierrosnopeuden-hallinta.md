@@ -31,7 +31,7 @@ Saada tuulettimen kierrosnopeudet sellaiseksi että tuuletin ei aiheuta kovin ko
 | 1. Aseta tuulettimen nopeus 20% | Tuulettimen nopeutta säädetty 20% |
 | 2. Aseta tuulettimen nopeus 120% | Ei salli tuulettimen nopeutta. Ei toteudu |
 | 3. Aseta tuulettimen nopeus 10% | Tuulettimen nopeutta säädetty 10% |
-
+| 4. Aseta tuulettimen nopeus -10% | Ei salli tuulettimen nopeutta. Ei toteudu |
 
 
 ### Huomioitava testin aikana
