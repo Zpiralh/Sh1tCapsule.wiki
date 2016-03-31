@@ -38,10 +38,3 @@ n/a
 
 * Kehitysideat otettava vastaan
 * Voi olla sotkuista touhua
-
-
-### Aikataulu/Roadmap
-
-
-
-
