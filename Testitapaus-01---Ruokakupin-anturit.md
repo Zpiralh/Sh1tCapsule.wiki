@@ -36,9 +36,12 @@ Toistetaan seuraavat testiaskeleet seuraavilla arvoilla 100%, 50% ja 0%
 
 ### Huomioitava testin aikana
 
+1. 
+2. 
+
 ### Testin lopputilanne (End-State)
+
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS 
-FAIL 
+(PASS FAIL)
