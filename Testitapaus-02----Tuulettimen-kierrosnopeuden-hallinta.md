@@ -19,7 +19,7 @@ Saada tuulettimen kierrosnopeudet sellaiseksi että tuuletin ei aiheuta kovin ko
 
   * Vaatimus:
   * Käyttötapaus:
-  * Ominaisuus: [Tuuletin](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus6)
+  * Ominaisuus: [Tuuletin](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-03:-Tuuletin)
 
 ### Alkutilanne (Pre-state): 
 
