@@ -4,3 +4,6 @@
 
 #### 2)
 - Namut kaadetaan koneeseen
+
+#### 3)
+- Kone on linkitetty käyttäjän ShitApp tunnukseen ja nyt käyttäjä voi antaa namuja lemmikillensä.
