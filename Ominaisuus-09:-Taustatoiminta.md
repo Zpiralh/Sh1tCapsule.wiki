@@ -1,7 +1,7 @@
-# ShitAppin taustatoiminta
+# Ominaisuus 09: ShitAppin taustatoiminta
 
 * Ominaisuuden vastuuhenkilö: Jaakko Tammela
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status: Hyväksytty
 
 ### Kuvaus
 
