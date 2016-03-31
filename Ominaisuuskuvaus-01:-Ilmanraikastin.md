@@ -1,7 +1,7 @@
 # Ominaisuus 01: Ilmanraikastin
 
 * Ominaisuuden vastuuhenkilö: seeeya
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status: Hyväksytty
 
 ### Kuvaus
 
