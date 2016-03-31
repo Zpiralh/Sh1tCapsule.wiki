@@ -28,7 +28,6 @@ Saada tuulettimen kierrosnopeudet sellaiseksi että tuuletin ei aiheuta kovin ko
 ### Testiaskeleet (Test Steps)
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-
 | 1. Aktivoi tuulettimen | Tuuletin käynnistyy |
 | 2. Aseta tuulettimen nopeus 20% | Tuulettimen nopeutta säädetty 20% |
 | 3. Aseta tuulettimen nopeus 120% | Tuulettimen nopeus ei muutu|
