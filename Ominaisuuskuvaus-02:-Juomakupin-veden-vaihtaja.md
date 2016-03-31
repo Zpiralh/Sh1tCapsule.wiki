@@ -19,19 +19,19 @@ n/a
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä saa vaihdettua lemmikkinsä juomaveden mihin aikaan
+* Käyttäjä saa vaihdettua lemmikkinsä juomaveden mihin aikaan tahansa
 * Veden tila nähtävissä ShitAppissa
 * Ilmoitus ylläpitäjälle kun säiliönvesi on vähissä.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Vesi voi loppua.
-* 
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
 * Vettä oltava säiliössä 
-* Viemäröintioltava hyvin lähellä johon saadaan vanha vesi menemään
+* Viemäröinnin oltava hyvin lähellä johon saadaan vanha vesi menemään suoraan
 
 
 ### Testauksessa huomioitavaa:
