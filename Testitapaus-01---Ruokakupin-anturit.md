@@ -21,7 +21,7 @@ Saada selville miten paljon ulkoiset tekijät vaikuttavat anturien antamaan data
 
   * Vaatimus: []()    
   * Käyttötapaus: []()
-  * Ominaisuus: []()
+  * Ominaisuus: [Ominaisuus X](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuus-X)
 
 ### Alkutilanne (Pre-state): 
 
