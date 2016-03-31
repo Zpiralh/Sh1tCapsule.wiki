@@ -29,5 +29,3 @@ ShitApp ylläpitää muutamia toimintoja taustalla, vaikka appi olisi suljettuna
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Ilmoitusviestiä tulee voida vaihtaa
-
-### Aikataulu/Roadmap
