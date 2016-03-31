@@ -1,4 +1,4 @@
-# Täyttöominaisuus
+# Ominaisuus 06: Täyttöominaisuus
 
 * Ominaisuuden vastuuhenkilö: Elias Virtanen
 * Status: Hyväksytty
