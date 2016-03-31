@@ -1,4 +1,4 @@
-# ShitAppin lemmikin hyvinvointivalvonta
+# Ominaisuus 08: ShitAppin lemmikin hyvinvointivalvonta
 * Ominaisuuden vastuuhenkilö: Jaakko Tammela
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
