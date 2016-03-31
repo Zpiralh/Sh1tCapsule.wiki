@@ -18,7 +18,7 @@ ShitApp ylläpitää muutamia toimintoja taustalla, vaikka appi olisi suljettuna
 
 ### Käyttöliittymänäkymä/mock
 
-![]()
+n/a
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
