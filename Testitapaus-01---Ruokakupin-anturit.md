@@ -49,7 +49,7 @@ Toistetaan seuraavat testiaskeleet seuraavilla arvoilla 100%, 50% ja 0%
 
 ### Testin lopputilanne (End-State)
 
-
+Anturi havaitsee ruokakupin tilan oikein
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
