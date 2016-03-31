@@ -17,7 +17,7 @@ Testataan veden vaihtoon liittyviä
 
 ### Linkit
 
-  * Vaatimus:
+  * Vaatimus:[PRQ0003](https://github.com/Zpiralh/Sh1tCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-vaatimukset-functional-requirements) [PRQ0004](https://github.com/Zpiralh/Sh1tCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-vaatimukset-functional-requirements)
   * Käyttötapaus: [Vedenvaihtaja](https://github.com/Zpiralh/Sh1tCapsule/wiki/UseCASE-Vedenvaihtaja)
   * Ominaisuus: [Vedenvaihtaja](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-02:-Juomakupin-veden-vaihtaja)
 
