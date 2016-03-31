@@ -1,4 +1,4 @@
-# ShitCapsulen valvonta
+# Ominaisuuskuvaus 07: ShitCapsulen valvonta
 
 * Ominaisuuden vastuuhenkilö: Jaakko Tammela
 * Status: Hyväksytty
