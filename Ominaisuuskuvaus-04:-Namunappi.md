@@ -1,4 +1,4 @@
-# Namunappi
+# Ominaisuus 04: Namunappi
 
 * Ominaisuuden vastuuhenkilö: Elias Virtanen
 * Status: Hyväksytty
