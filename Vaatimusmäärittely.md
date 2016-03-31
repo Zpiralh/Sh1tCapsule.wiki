@@ -230,15 +230,28 @@ ohjelmiston osa-alueita/lohkoja?
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |YVA0001| Palvelun täytyy toimia jokaisessa Androidin versiossa | Tekninen | "ASAP"-tuotantotiimi | Ulla | P5 | 
 |YVA0002| Palvelun täytyy toimia Windows Phonessa | toteutus |  "ASAP"-tuotantotiimi | Simo |  P5 | 
-|YVA0003| Nikke Kage tahtoo että palvelu toimii hänen mikroaaltouunillaan | toteutus |  "ASAP"-tuotantotiimi | Markku |  P1 |
-
+|YVA0003| ShitCapsule on aktivoitu käyttöön ohjeiden mukaisesti | käyttö|  Käyttäjä | Keijo|  P1 |
+|YVA0004| ShitApp / ShitCapsulen-hallintapaneeli on aktivoitu käyttö|  Käyttäjä | Seppo|  P1 |
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0001| Pankkitunnuksella tunnistautuminen | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0002| Mobiilivarmenteella tunnistautuminen | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0003| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
+|VAT0004| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+
+  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+
+## Ominaisuus kohtaiset vaatimukset 
+
+| Vaatimus ID | Kuvaus | Tyyppi | Ominaisuus | Vastuullinen | Prioriteetti | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|PRQ0001| Ilmanraikastin on aktivoitu ShitCapsulen asetuksista | Ilmanraikastin | "ASAP"-tuotantotiimi | P3 |
+|PRQ0002| Ilmanraikastin on asennettu pakkausselosteen mukaisesti | Ilmanraikastin | "ASAP"-tuotantotiimi | P3 |
+|PRQ0003| Vesisäiliöön on helppo lisätä vettä. | Vedenvaihtaja |  "ASAP"-tuotantotiimi | P3 |
+|PRQ0004| Juomakupin poistoputki ei ole tukossa. | Vedenvaihtaja |  "ASAP"-tuotantotiimi | P1 |
+|PRQ0005| Tuuletin ei ole tukossa. | Tuuletin |  "ASAP"-tuotantotiimi | P1 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
@@ -251,7 +264,7 @@ ohjelmiston osa-alueita/lohkoja?
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
 |VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P1 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
