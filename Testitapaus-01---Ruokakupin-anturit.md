@@ -49,4 +49,5 @@ Anturi havaitsee ruokakupin tilan oikein
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS: Anturit antavat oletetun arvon kaikissa askeleissa
+
 FAIL: Data ei ole oikein
