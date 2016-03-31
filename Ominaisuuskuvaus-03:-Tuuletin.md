@@ -27,11 +27,6 @@ n/a
 * Tuuletin voi pitää kovaa meteliä
 
 
-### Ominaisuuteen liittyvät rajaukset
-
-* Tuuletusominaisuus aktivoituna ShitAppissa.
-
-
 ### Testauksessa huomioitavaa:
 
 * Käyttäjien mielipiteet otettava huomioon
