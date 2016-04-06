@@ -10,13 +10,13 @@ Ilmanraikastin raikastaa ilman ShitCapsulen sisällä ja hävittää ulosteen ja
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että ilmanraikastin toimii erittäin hyvin ja että se on helposti käytettävissä
-* _Ylläpitäjänä haluan, että ilmanraikastin on helppo asentaa ja vaihtaa ShitCapsuleen.
+* Käyttäjänä haluan, että ilmanraikastin toimii erittäin hyvin ja että se on helposti käytettävissä
+* Ylläpitäjänä haluan, että ilmanraikastin on helppo asentaa ja vaihtaa ShitCapsuleen.
 #3
 
 ### Käyttöliittymänäkymä/mock
 
-
+[FluidUi](https://www.fluidui.com/editor/live/preview/p_mermmfK7TpszvF520NBLksgCPGBMgDZN.1458226482654)
 [![](http://student.labranet.jamk.fi/~K2543/suunnittelu/IlmanRaikastin_PIANI.PNG)](http://student.labranet.jamk.fi/~K2543/suunnittelu/IlmanRaikastin_ISO.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
