@@ -1,4 +1,6 @@
+[Linkki todennäköisesti paremmin ajan tasalla olevaan vaatimusmäärittelyyn](https://github.com/Zpiralh/Sh1tCapsule/blob/master/Vaatimusmaarittely.md)
 
+------------
 ## ShitCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
 Dokumentin versionumero 0.1
@@ -11,22 +13,19 @@ Julkinen
 
 ShitCapsule Oy
 
-
-
 ## Sisältö
 
 --
-
 
 ## Johdatus
 
 * Dokumentin tehtävänä on esitellä uusi innovatiivinen laite eläimelle ja omistajalle. 
 
-
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
   * Tuotteen odotetaan mullistavan eläimenhoidon maailman! Se toimii silloin kun omistaja on poissa eläimen luolta.
-  * Kalervo Pulsu, 72, lähti partioleirille. Hänen koiransa jäi vesikauhuisena kotiin nuolemaan näppejänsä. Kalervoa jäi ahdistamaan koiransa kohtalo mutta onneksi hän oli viime viikolla ostanut ShitCapsulen ja ladannut smarthhhphoneensa ShitApin. ShitApin kautta Kalervo päätti ottaa vidyapuhelun koiruliinsa ja antoi pari namulia sille. Kalervo Pulsu, 72, on siis onnellinen miekkonen=)
+  * Kalervo Pulsu, 72, lähti partioleirille. Hän koiransa kotiin, koska tämä oli kipeänä. Kalervoa jäi ahdistamaan koiransa tila,mutta onneksi hän oli viime viikolla ostanut ShitCapsulen ja ladannut älypuhelimeensa ShitAppin. ShitAppin kautta Kalervo päätti ottaa videopuhelun koiraansa ja antoi tälle muutaman namun. Kalervo Pulsu, 72, on tyytyväinen ostokseensa.
+
 ### Tilaaja
 
   * Jarno AKA NarsuMan
@@ -37,32 +36,19 @@ ShitCapsule Oy
 
 ### Aikataulu
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
-
-| Etappi | Alkaa | Loppuu | | | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+Tarkkaa aikataulua ei olla määritelty
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
 
 ### Sidosryhmät (Stakeholders)
 
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 * Kiinnostuneita ovat kaikki, jotka jättävät eläimensä yksin kotiin usein!
 
-Sidosryhmät (esimerkkejä)
+Sidosryhmät
 
-* [Linkki sidosryhmän omaan sivuun](https://github.com/Zpiralh/Sh1tCapsule/wiki/Sidosryhm%C3%A4)
+* [Sidosryhmän sivu](https://github.com/Zpiralh/Sh1tCapsule/wiki/Sidosryhm%C3%A4)
 * PissCapsule Oy, Kilpailija
-
-
-Tunnistetut asiakasprofiilit 
 
 ## Asiakasprofiilit (Customer Profiles)
 
@@ -93,134 +79,72 @@ Tunnistetut asiakasprofiilit
 
 ![](http://student.labranet.jamk.fi/~K3297/Sidosryhma.png)
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
-
-![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
-
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+Palvelusta on saatavilla mobiili- ja web-versiot.
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
+### Asiakaspolku tuotteen käyttöönotto [Jamppa K. Ukan](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-8) näkökulmasta
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+![](http://student.labranet.jamk.fi/~K2543/suunnittelu/jamppa_blueprintterinjo.png)
 
-* lorem ipsum
-* Blue Print-kuva ?
+### Asiakaspolku namujen antamiseen älypuhelimen avulla, profiilina [Jarmo Purnu](https://github.com/Zpiralh/Sh1tCapsule/wiki/Profiili-1) näkökulmasta
 
+![](http://student.labranet.jamk.fi/~H9576/Namunappi%20-%20New%20Page%281%29.png)
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku ShitCapsulen valvomiseen [Jarmo Purnun] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
-
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
+![](https://www.lucidchart.com/publicSegments/view/5cee2014-53d9-4d46-9601-7581fd9ea8ce/image.png)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+### Ominaisuus 1: Juomakupin veden vaihtaja
 
-### Ominaisuus 1 Nightvision kamerassa
+[Linkki wikiin](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-02:-Juomakupin-veden-vaihtaja)
 
-  * NÄKEÄÄ PIMEÄSSÄKIN ELUKKANSA.
-  * NIGHTVISION GOGGLESIT
-  * USKOMATON UI NÄKYMÄ
-  * VOI TESTATA LAITTAMALLA VALOT KIINNI
-  * BOOM!
+### Ominaisuus 2: Namunappi
 
-### Ominaisuus 2 NAMUNAPPI
+[Linkki wikiin](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-04:-Namunappi)
 
-  * NAMUA LENTÄÄ PUTKESTA KUN NAPPIA PAINAA
-  * NAMUNAPPI VAATII PALJON NAMUJA SEKÄ MASSIA OSTAA NIITÄ
-  * IIIISO PUINAINEN NAPPI JOSSA LUKEE NAMUJA
-  * VOI TEHDÄ ELÄIMESTÄ YLIPAINOISEN
+### Ominaisuus 3: Capsulen valvonta
 
-### Ominaisuus 3 ILMANRAIKASTIN NAPPI
-* VAIN SAATAVANA LISÄLAITTEEN KANSSA
-* RAIKASTAA ELÄIMEN ULOSTEEN JA VIRTSAN HAJUN ERITTÄIN TEHOKKAASTI NÄIN TEHOKASTA ILMANRAIKASTINTA EI OLE MUILLA.
-* PAINETAAN NAPPIA SHITAPPISSÄ JOKA AKTIVOI ILMANRAIKASTIMEN SHITCAPSULEN SISÄLLÄ
-* TARVITSEE VALITTAVISSA OLEVAN HAJUN.
-* ERITTÄIN HELPOSTI SAATAVISSA SHITAPPISSA
-* TESTAUKSESSA HUOMIOITAVA SE ETTÄ VOI AIHEUTTAA TESTIVAIHEESSA HAJUHAITTOJA
+[Linkki wikiin](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-07:-Valvonta)
 
+### Ominaisuus 4: ShitAppin taustatoiminta
 
-### Ominaisuus 4 VIDEOPUHELUSSA KAMERAN KÄÄNTÄMINEN
+[Linkki wikiin](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-09:-Taustatoiminta)
 
-  * KAMERA KÄÄNTYY HALUTTUUN SUUNTAAN 
-  * PUHELIN, KAMERASSA KÄÄNTYVÄ ALUSTA
-  * UI-NÄKYMÄ MELKEIN TÄYDELLINEN
-  * JEP
-  * HUOMIOITAVAA TESTAUKSESSA KAMERAN KÄÄNTYVÄN ALUSTAN ÖLJYT JA PURKALLA KIINNITYS
+### Ominaisuus 5: Lemmikin hyvinvointivalvonta
 
-### Ominaisuus 5 RANKASUKOPPI
-
-  * RANKAISEE ELUKKAA KUN SE TOIMII VÄÄRIN
-  * VEITSI
-  * VÄKIVALTAINEN UI NÄKYMÄ
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+[Linkki wikiin](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-08:-Lemmikin-hyvinvointivalvonta)
 
 ## Käyttötapaukset
 
-### Tärkeimmät käyttötapaukset kuvana
-
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
-
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Namujen antaminen](https://github.com/Zpiralh/Sh1tCapsule/wiki/Ominaisuuskuvaus-04:-Namunappi)
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Valvonta](https://github.com/Zpiralh/Sh1tCapsule/wiki/USE-CASE-JAAKKO)
 
 ### Käyttötapaus 3
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Ylläpito](https://github.com/Zpiralh/Sh1tCapsule/wiki/USE-CASE-NIKO)
 
 ## Riskit  (Risks)
 
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
-
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | - | P1 |
-|RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
+|RISK001| Laitteen mahdollinen ylikuumeminen on huomioitava | Toiminnallinen | - | - | P1 |
+|RISK002| Laite on sijoitettu siten että laitteen ilmanotto- ja poistoaukot eivät ole tukossa | Toiminnnallinen | - | - | P5 |
+|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | - | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 ## Yleiset vaatimukset (Functional Requirements)
 
@@ -228,143 +152,66 @@ ohjelmiston osa-alueita/lohkoja?
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia jokaisessa Androidin versiossa | Tekninen | "ASAP"-tuotantotiimi | Ulla | P5 | 
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | toteutus |  "ASAP"-tuotantotiimi | Simo |  P5 | 
-|YVA0003| ShitCapsule on aktivoitu käyttöön ohjeiden mukaisesti | käyttö|  Käyttäjä | Keijo|  P1 |
-|YVA0004| ShitApp / ShitCapsulen-hallintapaneeli on aktivoitu käyttö|  Käyttäjä | Seppo|  P1 |
+|YVA0001| Laite on kytkettynä internettiin | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 | 
+|YVA0002| Laite on kytkettynä verkkovirtaan | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 | 
+|YVA0003| Laitteen päällä ei tule olla mitään | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0004| Laitteessa käytetään vain siihen suunniteltuja lisälaitteita | Toteutus | "ASAP"-tuotantotiimi | Niko |  P2 |
+|YVA0005| Laitteen hallintaa voi käyttää 24 tuntia vuorokaudessa | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0006| ShitAppin on oltava helppokäyttöinen | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0007| ShitCapsulen hallintapaneelin on sovelluttava kaikenikäisille | Toteutus | "ASAP"-tuotantotiimi | Niko |  P2 |
+|YVA0008| ShitCapsulen virhetilanteissa ShitCapsulea on käytettävä vain merkkihuollossa | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0009| ShitCapsulen sijoituspaikan on noudatettava paloturvallisuusmääräyksiä | Toteutus | "ASAP"-tuotantotiimi | Niko |  P3 |
+|YVA0010| ShitCapsulea on säilytettävä huoneenlämmössä | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0011| Palvelussa on mahdollisuus tunnustautua pankkitunnuksella | Toteutus | "ASAP"-tuotantotiimi | Niko |  P2 |
+|YVA0012| Palveluun on mahdollisuus tunnustautua mobiilivarmenteella | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0013| Palveluun on oltava mahdollisuus vaihtaa salasana | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0014| Palvelussa on oltava mahdollisuus palauttaa unohtunut salasana | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0015| Palvelussa on oltava mahdollisuus palauttaa unohtunut käyttäjätunnus | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0016| Laite on asennettu pakkausselosteessa olevien ohjeiden mukaisesti | Toteutus | "ASAP"-tuotantotiimi | Niko |  P1 |
+|YVA0017| Ruokakupin anturien tulee havaita mahdolliset ulkoiset muuttujat ja lukea ne pois ShitAppissä näkyvästä datasta | Toteutus | "ASAP"-tuotantotiimi | Jaakko |  P2 |
+|YVA0018| ShitAppin tulee ilmoittaa jos ruokakuppi on liian tyhjä | Toteutus | "ASAP"-tuotantotiimi | Jaakko |  P1 |
+|YVA0019| ShitAppin tulee ilmoittaa jos vesikuppi on liian tyhjä | Toteutus | "ASAP"-tuotantotiimi | Jaakko |  P1 |
+|YVA0020| ShitAppin tulee ilmoittaa jos vessalaatikko on liian likainen | Toteutus | "ASAP"-tuotantotiimi | Jaakko |  P1 |
+
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001| Pankkitunnuksella tunnistautuminen | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Mobiilivarmenteella tunnistautuminen | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0003| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0004| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | - | P1 |
+|VAT0002| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | - | Toiminnnallinen | "ASAP"-tuotantotiimi | P3 |
+|VAT0003| Namunapin äänimerkki ei ole liian kova ääninen | Tekninen | "ASAP"-tuotantotiimi | Elias | P3 |
+|VAT0004| ShitApp ei saa kuluttaa akkua liikaa | Tekninen | "ASAP"-tuotantotiimi | Elias | P2 |
+|VAT0005| ShitApp sovelluksen täytyy pystyä lataamaan jokaisessa maassa | Toteutus | "ASAP"-tuotantotiimi | Elias | P3 |
+|VAT0006| ShitAppistä täytyy olla tietokoneelle ladattava versio | Tekninen | "ASAP"-tuotantotiimi | Elias | P2 |
+|VAT0007| Ilmoituksen tulee olla teksti- tai ääni-ilmoitus riippuen mikä anturin tila on (alhainen = ääni-ilmoitus, korkea = teksti-ilmoitus) | Toteutus | "ASAP"-tuotantotiimi | Jaakko |  P1 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-## Ominaisuus kohtaiset vaatimukset 
-
-| Vaatimus ID | Kuvaus | Ominaisuus | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|PRQ0001| Ilmanraikastin on aktivoitu ShitCapsulen asetuksista | Ilmanraikastin | "ASAP"-tuotantotiimi | P3 |
-|PRQ0002| Ilmanraikastin on asennettu pakkausselosteen mukaisesti | Ilmanraikastin | "ASAP"-tuotantotiimi | P3 |
-|PRQ0003| Vesisäiliöön on helppo lisätä vettä. | Vedenvaihtaja |  "ASAP"-tuotantotiimi | P3 |
-|PRQ0004| Juomakupin poistoputki ei ole tukossa. | Vedenvaihtaja |  "ASAP"-tuotantotiimi | P1 |
-|PRQ0005| Tuuletin ei ole tukossa. | Tuuletin |  "ASAP"-tuotantotiimi | P1 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
+  * P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
-
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P1 |
+|VAL0001| ShitCapsule täytyy saada eri väreillä | Toteutus | "ASAP"-tuotantotiimi | Elias | P3 |
+|VAT0002| ShitAppiä pyritään parantamaan palautteen avulla | Tekninen | "ASAP"-tuotantotiimi | Elias | P1 |
+|VAT0003| ShitAppiä päivitetään ja huolletaan useasti vuoden aikana | Tekninen | "ASAP"-tuotantotiimi | Elias | P4 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 ### Käytettävyys
 
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
+  * Helppokäyttöisyys prioriteettina
+  * Web-version ja puhelinversion tulee tarjota samanlainen käyttäjäkokemus
 
 # Käyttöliittymä prototyyppi
 
-
 ### Prototyypin esittely
 
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+   * [Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_mermmfK7TpszvF520NBLksgCPGBMgDZN.1460032900853)
+   * FluidUI:n rajoitusten takia voi prototyypistä tarkastella vain ilmanraikastus-ominaisuutta
+   * Prototyypistä näkyy kuitenkin miten suurin piirtein tablet-versio toimii
 
-
-## Palvelun/ohjelmiston arkkitehtuuri
-
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
-  * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
-  
-
-![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
-
-   * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
-
-
-
-
-### Luokkaehdokkaat (Class proposal)
-
-  * Yleensä osa tarkempaa suunnittelua
-  * Voidaan viitata linkeillä...
-
-  * Tunnistetut luokkaehdokkaat
-
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
-
-### Luokkamalli (Class Diagram)
-
-  * Ainoastaan karkea kuvaus tarpeen ?
-
-![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
-
-### Toiminta kuvaus (Sequence Diagram)
-
-  * Sekvenssikuvalla on aika kätevä esittää muutakin
-
-![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
-
-### Sijoittelunäkymä (Deployment diagram
-
-  * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
-  * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
-  * Miten olemassa oleva järjestelmä tulee karkeasti toimimaan
-
-![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
-
-
-## Riskiperustainen esi-testaussuunnitelma
-
-### Tunnistetut riskit ja testikohtee
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-##  Julkaisusuunnitelma ja priorisointi
-
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
-
+##  Julkaisusuunnitelma
 
 Toiminnallisuudet ja toteuttamisjärjestys
 
-  * Ominaisuus 1 - Maaliskuu 2019
-  * Ominaisuus 3 - Huhtikuu 2019
-  * Ominaisuus 5 - Toukokuu 2019
-  * Ominaisuus 2 - Syyskuu 2019
-  *     
-
-
-### Priorisointi 
-
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Standardit ja lähteet
-
-  * ISTQB
-  * IPMA
-  * etc..
-
-
-
-# Lähteet
-
-# Lähteitä
-
-  * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
+Tarkkaa aikataulua ei olla määritelty, mutta kaikki wikissä määritellyt ominaisuudet (Ominaisuuskuvaus 01-09) tulee saada 80% toiminnallisiksi ennen kun voidaan aloittaa betatestausta.
