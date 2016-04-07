@@ -39,5 +39,3 @@ ShitCapsule tarjoaa ShitAppin kautta häkin helppokäyttöisiä valvontatyökalu
 
 * Kuinka alhaiseksi voidaan saada antureiden ja ShitAppin välinen viive
 * Kuinka ulkoiset tekijät vaikuttavat anturien antamaan dataan. Esim. vaikuttaako kanin ruokakuppiin raahaama herkkutanko anturin antamaan ruokalukemaan
-
-### Aikataulu/Roadmap
